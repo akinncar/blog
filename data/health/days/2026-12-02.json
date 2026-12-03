@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "steps": 4054,
+  "calories_kcal": 687,
+  "exercise_min": 52,
+  "stress_avg": 33,
+  "resting_hr": 55,
+  "hrv_avg_ms": 71,
+  "sleep": {
+    "total_min": 450,
+    "deep_min": 87,
+    "light_min": 253,
+    "rem_min": 98,
+    "awake_min": 12,
+    "avg_hr": 55,
+    "score": 96
+  }
+}
