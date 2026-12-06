@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
-  "steps": 91,
-  "calories_kcal": 24,
-  "exercise_min": 0,
-  "stress_avg": 14,
+  "steps": 4068,
+  "calories_kcal": 383,
+  "exercise_min": 1,
+  "stress_avg": 32,
   "resting_hr": 55,
   "hrv_avg_ms": 76,
   "sleep": {
